@@ -4,17 +4,20 @@
 
 
 **Profile Overview**
-
-PhD-qualified Data Scientist and Machine Learning Engineer with over 10 years of experience in quantitative analytics, machine learning, and software-driven business solutions. Currently engineering production-oriented AI and ML systems using LLMs, RAG, AI Agents, Computer Vision, and modern MLOps practices. Focused on designing reliable, scalable automation systems that convert complex workflows into production-ready solutions.
+Ph.D. Scientist specializing in Data Science with a strong background in machine learning, statistical modeling, and applied AI. Extensive experience in the end-to-end development of production-ready AI applications leveraging LLMs, RAG architectures, multi-agent systems, computer vision, and intelligent process automation. Proven hands-on expertise in designing complex AI workflows, integrating AI services via APIs and webhooks, evaluating and optimizing model performance, and building scalable Python applications alongside reproducible MLOps pipelines (Docker, CI/CD, automated testing). Combines deep analytical rigor with solid software engineering skills to translate complex business and technical requirements into efficient, scalable AI solutions.
 
 
 **Technical Skills**
 
-AI & Machine Learning: LLMs, Prompt Engineering, Retrieval-Augmented Generation (RAG), AI Agents, Computer Vision, Supervised Learning, NLP, Text Mining, Predictive Analytics
-Frameworks & Libraries: PyTorch, YOLOv11, ByteTrack, OpenCV, LangGraph, LlamaIndex, ChromaDB, Scikit-learn, Pandas, NumPy, Streamlit
-MLOps & Engineering: Docker, GitHub Actions, Pytest, Ruff, CI/CD, Automated Testing, Vector Databases, Microsoft Azure
-Languages: Python, SQL, R
-Analytics & BI: Google BigQuery, Looker Studio, Tableau, Statistical Modeling, A/B Testing
+Programming Languages: Python, SQL, R
+AI & Machine Learning: Machine Learning, Supervised Learning, Classification, Regression, Feature Engineering, Model Evaluation, Predictive Analytics, NLP, Text Mining, Sentiment Analysis, Computer Vision, Deep Learning, LLMs, Prompt Engineering, RAG, Agentic AI
+Frameworks & Libraries: Scikit-learn, Pandas, NumPy, TensorFlow, OpenCV, YOLOv11, ByteTrack, LangGraph, LlamaIndex, ChromaDB
+Generative AI: Claude API, Groq API, LLM Integration, Vector Search, Embeddings, Retrieval Pipelines, RAG Evaluation (Ragas)
+Software & AI Engineering: FastAPI, Streamlit, REST APIs, Webhooks, Docker, Pytest, Ruff, CI/CD, GitHub Actions, Automated Testing, Code Quality, Git, GitHub, Pull Requests, Code Review
+Cloud & Data Platforms: Microsoft Azure, Google BigQuery, Google Cloud Platform (Architectural Design), Looker Studio
+Analytics & Visualization: Tableau, Matplotlib, Statistical Modeling, A/B Testing, Business Analytics, Data Visualization
+Development Tools: VS Code, Jupyter Notebook, Google Colab, RStudio
+Soft Skills: Analytical Thinking, Problem-Solving, Technical Concept Development, Interdisciplinary Collaboration, Stakeholder Communication, Project Coordination
 
 
 **Featured AI Projects**
