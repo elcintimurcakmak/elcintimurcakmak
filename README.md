@@ -1,6 +1,6 @@
 # Dr. Elcin Timur Cakmak
 
-**Data Scientist & Machine Learning Engineer** | Computer Vision | LLM Applications | AI Agents  
+**AI Engineer | Data Scientist** | Applied AI | LLMs | AI Automation | Computer Vision  
 
 
 **Profile Overview**
